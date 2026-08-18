@@ -1,0 +1,72 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    width: 1240px;
+    margin: 0 auto;
+}
+.main_menu{
+    margin-top: 100px ;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+        /* margin: 100px; */
+    padding: 20px 40px;
+    /* width: 350px; */
+    background-color: beige;
+}
+.btnEiditng{
+    padding-top: 10px ;
+}
+.delete{
+    color: black;
+    padding: 4px;
+    /* font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif; */
+    background-color: red;
+    border: none;
+    border-radius: 4px;
+}
+
+
+.edit{
+    color: black;
+    padding: 4px;
+    /* font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif; */
+    background-color: green;
+    border: none;
+    border-radius: 4px;
+    transition: all linear .3s;
+}
+.inputBox{
+    color: black;
+    padding: 10px 20px; 
+    background-color: rgb(34, 147, 137);
+    border-radius: 8px;
+    border: none;
+    transition: all linear .3s;
+    
+}
+.inputBox:hover{
+    background-color: transparent;
+    transition: all linear .3s;
+}
+.submitBtn{
+     color: black;
+    padding: 10px 20px; 
+    background-color: rgb(84, 119, 85);
+    border-radius: 8px;
+    border: none;
+    /* transition: all linear .3s; */
+}
+.submitBtn:active{
+    box-shadow: 5px 3px 2px 3px ;
+    color: rgb(4, 156, 128);
+}
+.inputList{
+    /* padding: 20px; */
+    text-align: center;
+    margin: 0 auto;
+}
